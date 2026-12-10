@@ -1,10 +1,14 @@
 [[categories]]
+name = "Agentic AI Engineering"
+skills = ["Agentic Pipelines", "Pydantic AI", "LLM Evals & Model Routing", "Prompt Caching", "Sandbox Verification", "Multi-Agent Orchestration", "Skills", "MCP", "Langfuse", "CI/CD (review, triage, codegen)"]
+
+[[categories]]
 name = "CI/CD & Configuration Management"
-skills = ["Jenkins", "GitHub Actions", "Azure DevOps", "ArgoCD", "FluxCD", "GitOps", "Ansible", "SaltStack", "Helm", "Kustomize", "Skaffold", "Jenkins Shared Libraries", "GitHub Actions Runner Controller (ARC)"]
+skills = ["GitLab CI", "GitHub Actions", "Jenkins", "Azure DevOps", "ArgoCD", "FluxCD", "GitOps", "Ansible", "SaltStack", "Helm", "Kustomize", "Skaffold", "SOPS", "mise", "Jenkins Shared Libraries", "GitHub Actions Runner Controller (ARC)"]
 
 [[categories]]
 name = "Containerization & Orchestration"
-skills = ["Kubernetes", "Docker", "Amazon EKS", "Amazon ECS", "Karpenter", "Nomad", "Consul", "Service Mesh", "Envoy", "Amazon ECR", "Harbor"]
+skills = ["Kubernetes", "K3s", "kind", "Docker", "Amazon EKS", "Amazon ECS", "Karpenter", "Nomad", "Consul", "Service Mesh", "Envoy", "Amazon ECR", "Harbor"]
 
 [[categories]]
 name = "Cloud & Infrastructure as Code (IaC)"
@@ -20,19 +24,15 @@ skills = ["ISO 27001:2022", "SOC 2", "HIPAA", "GDPR", "ISMS", "SOP Documentation
 
 [[categories]]
 name = "Programming & Automation"
-skills = ["Golang", "Python", "Bash", "Nushell", "Groovy", "JavaScript", "PowerShell", "Prometheus Exporters", "Kubernetes Controllers/Operators"]
+skills = ["Golang", "Python", "TypeScript", "JavaScript", "Astro", "React", "Bash", "Nushell", "Groovy", "PowerShell", "uv", "Prometheus Exporters", "Kubernetes Controllers/Operators"]
 
 [[categories]]
 name = "Databases & Caching"
-skills = ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Valkey", "InfluxDB", "Amazon ElastiCache"]
+skills = ["ClickHouse", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Valkey", "InfluxDB", "Amazon ElastiCache"]
 
 [[categories]]
 name = "Observability & Site Reliability Engineering (SRE)"
 skills = ["Prometheus", "Alertmanager", "Grafana", "Loki", "Tempo", "OpenTelemetry", "Alloy", "Robusta", "Zabbix", "ELK", "New Relic", "Datadog"]
-
-[[categories]]
-name = "Agentic AI Engineering"
-skills = ["Skills", "Orchestration", "CI/CD (review, triage, codegen)", "MCP"]
 
 [[categories]]
 name = "Leadership"

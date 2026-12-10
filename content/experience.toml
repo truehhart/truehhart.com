@@ -1,7 +1,20 @@
 [[jobs]]
+title = "AI Pipeline Engineer"
+company = "CloudLinux (Imunify)"
+period = "Sep. 2026 - Present"
+description = "Lead engineer for CVE AutoAnalyst, a fully agentic, Kubernetes-orchestrated vulnerability analysis and virtual-patching pipeline protecting 1.2M+ WordPress sites. Architected the autonomous AI pipeline, shared Kubernetes execution platform, evaluation harness, observability stack, and public Virtual Patches portal."
+achievements = [
+  "Scaled automated WordPress vulnerability coverage by over 2.3x in under 3 months, raising coverage from ~31% to ~84% of coverable intake (over 85% on the highest-priority cohort), shipping 857 unique CVEs via the new pipeline (3x the legacy system's lifetime output) and blocking 318k+ real-world exploit attempts (3.38M+ across all automated rules).",
+  "Cut end-to-end \\textit{LLM} cost per released CVE by ~90%, from $58.45 down to $3.63-$5.01 (weekly burn down from ~$5k-$7k to ~$400-$875 while processing 2-3x more CVEs and 85B+ tokens): redesigned stages into persistent multi-turn \\textit{Pydantic AI} agent loops with minimal generic tools, raised prompt cache hit share from ~45% to 97%+ ($16.8k+ direct cache savings), eliminated runaway retry loops (54% of spend down to 0%), and routed models via automated evals.",
+  "Designed a sandbox-proven \\textit{PoC} red-teaming stage that reproduces real exploits against live \\textit{WordPress}/\\textit{MySQL} targets before rule authoring, proving 1,862 exploit paths across 1,463 live rules with 0% exclusions and a 0.27% false-positive hold rate (vs. 2.34% excluded on legacy rules), while fast-tracking critical and core CVEs to cut median time-to-protection by over 12x (716h to 56h; 24h SLA up 9x).",
+  "Migrated orchestration from legacy VM bash/tmux scripts to a \\textit{Go} \\textit{Kubernetes} operator on \\textit{K3s} managed via \\textit{GitOps} (\\textit{ArgoCD}, \\textit{OpenTofu}/\\textit{Terragrunt}, \\textit{SOPS}), then extracted a reusable execution operator (\\textit{StageRun}/\\textit{ExecutionPolicy} CRDs, \\textit{Python} SDK, \\textit{zstd}/\\textit{CAS} S3 ledger) adopted as the shared foundation for other teams' agentic pipelines.",
+  "Built \\textit{rulewatch}, a standalone \\textit{Kubernetes}/\\textit{ClickHouse} false-positive detection service monitoring 20.8M+ fleet hits across 860 active rules (cutting release ticks to under 5 minutes); created a shared \\textit{waf-sdk} and accelerated rules \\textit{CI/CD} from ~52 to ~14 minutes (3.7x faster), shrank worker images from 4 GiB to 900 MiB, repo clones from 2.6 GiB to 211 MiB, S3 artifacts by ~80% (~60 GiB), and pruned ~300k LOC of legacy code.",
+]
+
+[[jobs]]
 title = "DevSecOps Engineer"
 company = "Ketryx Corporation"
-period = "Mar. 2026 - Present"
+period = "Mar. 2026 - Sep. 2026"
 description = "Maintained and evolved the AWS infrastructure of a regulated medtech SaaS scaleup across 30+ customer-facing environments. Drove major platform migrations, infrastructure cost reduction, and the company's security and compliance operations."
 achievements = [
   "Led the platform's migration from \\textit{Elastic Beanstalk} to \\textit{ECS} to completion across 31 single-tenant enterprise and multi-tenant production environments: containerized the monolith, centralized environment states into a single deployment repository, and implemented job-queue and request-based autoscaling.",
